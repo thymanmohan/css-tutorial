@@ -1,0 +1,17 @@
+/*.article p {
+	color: green;
+	font-size: 30px;
+}*/
+
+/*.article > p {
+	color: green;
+	font-size: 30px;
+}*/
+
+/*h1 + P {
+	color: red;
+}*/
+
+h1 ~ p {
+	color: red;
+}
